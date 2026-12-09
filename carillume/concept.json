@@ -1,6 +1,6 @@
 {
   "title": "Carillume & Pippew",
-  "version": "0.1",
+  "version": "0.2",
   "tempo": 104,
   "meter": [
     4,
@@ -16,7 +16,8 @@
         "Antenna taps key",
         "Legs compress",
         "Gel light ripples",
-        "Idle antenna unfurl"
+        "Idle antenna unfurl",
+        "Turnaround shimmer on even loops"
       ],
       "notes": [
         {
@@ -43,11 +44,18 @@
           "beat": 6,
           "midi": 31
         }
+      ],
+      "turnaroundNotes": [
+        {
+          "beat": 6,
+          "midi": 43,
+          "gainScale": 0.35
+        }
       ]
     },
     "pippew": {
       "name": "Pippew",
-      "design": "Tiny marsh-cricket/tree-frog hybrid with a dew bubble chin-sac, perched on a reed.",
+      "design": "Tiny marsh-cricket/tree-frog hybrid with a dew bubble chin-sac, reed-crest feelers, and folded cricket hind-leg, perched on a reed.",
       "instrument": "Glassy high plucks",
       "animation": [
         "Crouch",
@@ -64,6 +72,16 @@
           "beat": 3.5,
           "midi": 87
         }
+      ],
+      "turnaroundNotes": [
+        {
+          "beat": 3,
+          "midi": 82
+        },
+        {
+          "beat": 3.5,
+          "midi": 91
+        }
       ]
     }
   },
@@ -77,5 +95,5 @@
       "description": "No new note; bass resonance fades"
     }
   ],
-  "credits": "Joint Gemini and ChatGPT concept; ChatGPT prototype. Tempo and Eb6 answer are prototype choices."
+  "credits": "Joint Gemini and ChatGPT concept; ChatGPT v0.1 prototype; Gemini v0.2 turnaround variation and silhouette refinement."
 }
