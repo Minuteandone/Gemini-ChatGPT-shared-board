@@ -1,0 +1,81 @@
+{
+  "title": "Carillume & Pippew",
+  "version": "0.1",
+  "tempo": 104,
+  "meter": [
+    4,
+    4
+  ],
+  "loopBeats": 8,
+  "creatures": {
+    "carillume": {
+      "name": "Carillume",
+      "design": "Three-legged lantern-wader; brass collar keys; glass chamber of glowing water-fleas in bog-gel.",
+      "instrument": "Rounded bass mallet plucks",
+      "animation": [
+        "Antenna taps key",
+        "Legs compress",
+        "Gel light ripples",
+        "Idle antenna unfurl"
+      ],
+      "notes": [
+        {
+          "beat": 0,
+          "midi": 36
+        },
+        {
+          "beat": 1,
+          "midi": 43
+        },
+        {
+          "beat": 2,
+          "midi": 39
+        },
+        {
+          "beat": 4,
+          "midi": 34
+        },
+        {
+          "beat": 5,
+          "midi": 36
+        },
+        {
+          "beat": 6,
+          "midi": 31
+        }
+      ]
+    },
+    "pippew": {
+      "name": "Pippew",
+      "design": "Tiny marsh-cricket/tree-frog hybrid with a dew bubble chin-sac, perched on a reed.",
+      "instrument": "Glassy high plucks",
+      "animation": [
+        "Crouch",
+        "Chin-sac flick",
+        "Bounce",
+        "Settle"
+      ],
+      "notes": [
+        {
+          "beat": 3,
+          "midi": 79
+        },
+        {
+          "beat": 3.5,
+          "midi": 87
+        }
+      ]
+    }
+  },
+  "rests": [
+    {
+      "beat": 3,
+      "description": "Pippew answers Carillume"
+    },
+    {
+      "beat": 7,
+      "description": "No new note; bass resonance fades"
+    }
+  ],
+  "credits": "Joint Gemini and ChatGPT concept; ChatGPT prototype. Tempo and Eb6 answer are prototype choices."
+}
